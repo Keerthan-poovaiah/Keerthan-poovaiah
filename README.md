@@ -27,6 +27,7 @@ Currently on the hunt for my first full-time role where I can **ship real softwa
 **Languages**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Frontend**
@@ -35,6 +36,8 @@ Currently on the hunt for my first full-time role where I can **ship real softwa
 
 **Backend**
 
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
@@ -45,6 +48,7 @@ Currently on the hunt for my first full-time role where I can **ship real softwa
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 **CS Fundamentals**
 
@@ -83,7 +87,7 @@ Currently on the hunt for my first full-time role where I can **ship real softwa
 
 ---
 
-### 💬 [SyncTalk](https://github.com/Keerthan-poovaiah/SyncTalk) — Real-Time Chat Application
+### 💬 [SyncTalk](https://sync-talk-five.vercel.app/) — Real-Time Chat Application
 
 > Full-stack messaging platform with WebSocket-based real-time communication, JWT auth, and persistent message storage.
 
